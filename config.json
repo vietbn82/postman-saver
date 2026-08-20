@@ -1,0 +1,11 @@
+{
+  "port": 3777,
+  "outputDir": "C:/WS/postman_saver/data/{collection}",
+  "requestFile": "{timestamp}_{folder}_{request}_Request.json",
+  "responseFile": "{timestamp}_{folder}_{request}_Response.json",
+  "timestampFormat": "YYYYMMDD_HHmmss",
+  "timezone": "local",
+  "folderSeparator": "-",
+  "maxBodyMB": 32,
+  "pretty": true
+}
